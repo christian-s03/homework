@@ -13,33 +13,33 @@ public class Task_9 {
         System.out.println("What operator?(+, -, *, /, %): ");
         char operator = sc.next().charAt(0);
 
-        double wynik;
-        boolean blad = false;
+        double result;
+        boolean mistake = false;
 
         switch (operator) {
             case '+':
-                wynik = num1 + num2;
+                result = num1 + num2;
                 break;
             case '-':
-                wynik = num1 - num2;
+                result = num1 - num2;
                 break;
             case '*':
-                wynik = num1 * num2;
+                result = num1 * num2;
                 break;
             case '/':
                 if (num2 == 0) {
-                    blad = true;
-                    wynik = 0;
+                    mistake = true;
+                    result = 0;
                 } else {
-                    wynik = num1 / num2;
+                    result = num1 / num2;
                 }
                 break;
             case '%':
                 if (num2 == 0) {
-                    blad = true;
-                    wynik = 0;
+                    mistake = true;
+                    result = 0;
                 } else {
-                    wynik = num1 % num2;
+                    result = num1 % num2;
                 }
                 break;
             default:
@@ -47,10 +47,10 @@ public class Task_9 {
                 return;
         }
 
-        if (blad) {
+        if (mistake) {
             System.out.println("Can't divide by zero!");
         } else {
-            System.out.println("Result is: " + wynik);
+            System.out.println("Result is: " + result);
         }
     }
 }
